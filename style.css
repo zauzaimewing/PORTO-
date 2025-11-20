@@ -1,0 +1,133 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    display:  flex;
+    flex-direction: column;
+    font-family: "Plus Jakarta Sans", sans-serif;
+ }
+
+ nav{
+    display: flex;
+    background-color: #222831;
+
+ }
+
+ nav ul{
+    display: flex;
+    gap: 20px;
+
+ }
+
+ nav ul li{
+    display: inline;
+
+ }
+
+ a{
+    text-decoration: none;
+    color: WHITE;
+ }
+
+ header{
+    display: flex;
+    background-color: blue;
+ }
+
+ header .profile{
+    width: 450px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;  
+    align-items: center;
+    background-color: #456882;
+ }
+
+  header .profile img{
+    width: 70%;
+    height: 75%;
+    margin: 20px;
+    border-radius: 20px;
+
+ }
+ 
+
+ header .title{
+    width: 100%;
+    padding: 20px;
+    background-color: #132440;
+    color: white;
+ }
+
+ .title .main, .title .sub{
+    display: flex;
+    margin-left: 20px;
+
+
+ }
+
+ header .title .main p{
+    font-size: flex;
+    
+    font-weight: bold
+ }
+
+ header .tilte .sub p{
+    font-size: 15px;
+    font-weight: normal;
+
+ }      
+ header .title .main span{
+   color: lightblue
+ }  
+         
+
+ section.main{
+   display: flex;
+   flex-direction: column;
+   background-color: beige;   
+ }
+
+ section.main .post1{
+   dis
+ }
+
+ section.main .post1 .exp{
+   width: 60%;
+   display: flex;
+   flex-direction: column;
+   justify-content:;
+ }
+
+
+
+ .post1 img{
+   width: 300px;
+   height: 290px;
+   object-fit: cover;
+   margin: 20px;
+   border-radius: 20px;
+   object-position: 10% 50%;
+   justify-content: ;
+ }
+
+ section.main h1{
+   margin-left: 20px;
+ }
+
+ .post1 .exp{
+   /*     */
+ }
+
+ footer{
+   width: 100%;
+   height: fit-content;
+   padding-top: 30px;
+   padding-bottom: 30px;
+   position: sticky;
+   bottom: 0;
+   background-color: black;
+   color: white;
+   display: flex;
+   justify-content: center;
+ }
